@@ -918,7 +918,7 @@ main{position:relative;flex:1;min-height:0}
 .star{position:relative;background:none;border:0;color:#3b4254;font-size:23px;padding:2px 2px;line-height:1}
 .star i{position:absolute;left:0;right:0;top:50%;margin-top:-4px;font-size:9.5px;font-style:normal;font-weight:900;color:#c9cfdb;line-height:1;text-align:center;text-shadow:none}
 .star.on i{color:#14161c}
-.star:hover{color:#8a92a8}.star.on{color:var(--gold)}.star[data-w=f].on{color:#ff6fae}
+.star:hover{color:#8a92a8}
 .stars{display:inline-flex;flex:none}
 .favTabs{display:flex;margin-bottom:6px}.favTabs button{margin-right:8px}
 .gProg{cursor:pointer}.gProg.cu b:before{content:'⏪ ';color:var(--ac2)}.gProg.rec b:before{content:'⏺ ';color:#ff4d4d}
@@ -1047,6 +1047,29 @@ form[data-type=m3u] .only-xtream,form[data-type=xtream] .only-m3u{display:none}
 .mvWrap:fullscreen .guideBar{display:none}
 .mvGrid{flex:1;display:grid;gap:6px;padding:6px;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;min-height:0}
 .mvGrid.l13{grid-template-columns:3fr 1fr;grid-template-rows:1fr 1fr 1fr}
+.mvGrid.l2{grid-template-columns:1fr 1fr;grid-template-rows:1fr}
+.mvGrid.l3{grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr}.mvGrid.l3 .mvCell:first-child{grid-row:1/3}
+.mvCell.off{display:none}
+#mvWrap.pfs{position:fixed;top:0;left:0;right:0;bottom:0;z-index:84}#mvWrap.pfs .guideBar{display:none}
+.mvCell.cfs{position:fixed!important;top:0;left:0;right:0;bottom:0;z-index:86;border:0;border-radius:0}
+#profiles{position:fixed;top:0;left:0;right:0;bottom:0;z-index:92;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px;overflow:auto}
+#profiles.hidden{display:none}
+#profiles h1{font-size:40px;font-weight:600;margin:0 0 36px;text-align:center}
+.pGrid{display:flex;flex-wrap:wrap;justify-content:center;max-width:1100px}
+.pTile{background:none;border:0;margin:0 16px 26px;padding:0;width:150px;color:var(--tx2);font-size:18px;text-align:center;outline:none}
+.pAv{width:150px;height:150px;border-radius:14px;display:grid;place-items:center;font-size:64px;font-weight:800;color:#0c0e13;margin-bottom:12px;border:4px solid transparent;transition:transform .15s;position:relative}
+.pTile:hover .pAv,.pTile:focus .pAv{border-color:#fff;transform:scale(1.06)}.pTile:hover,.pTile:focus{color:var(--tx)}
+.pAv.add{background:var(--bg3);color:var(--tx2);font-size:70px;font-weight:300}
+.pAv .ed{position:absolute;right:6px;bottom:6px;background:#000b;color:#fff;border-radius:8px;font-size:18px;padding:4px 7px}
+.pAv .kid{position:absolute;left:6px;top:6px;background:#000b;color:#fff;border-radius:6px;font-size:12px;padding:2px 6px;font-weight:700}
+.pBtns{margin-top:10px}.pBtns .btn{margin:0 6px}
+.pEdit{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:24px;width:min(520px,100%)}
+.pEdit label{display:block;color:var(--tx2);font-size:13px;margin-bottom:12px}
+.pEdit input[type=text]{display:block;width:100%;margin-top:4px;background:var(--bg3);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:18px;color:var(--tx);outline:none}
+.pCols{display:flex;flex-wrap:wrap;margin:6px 0 14px}.pCols button{width:42px;height:42px;border-radius:50%;border:3px solid transparent;margin:0 8px 8px 0}
+.pCols button.on,.pCols button:focus{border-color:#fff}
+#btnProf{font-weight:800;color:#0c0e13;border:0;font-size:16px}
+.star.on{color:var(--pc,var(--gold))}
 .mvGrid.l13 .mvCell:first-child{grid-row:1/4}
 .mvCell{position:relative;background:#0b0d12;border-radius:8px;overflow:hidden;border:2px solid #1b2030;min-height:0;cursor:pointer}
 .mvCell:hover{border-color:#39415a}
@@ -1092,7 +1115,7 @@ nav button.on .badge{background:#fff;color:var(--ac)}
 .tv .card:focus{outline:none!important}.tv .card:focus .poster{box-shadow:0 0 0 3px var(--ac);transform:scale(1.04)}
 .tv .ch:focus,.tv .cat:focus,.tv .epi:focus,.tv .gRow:focus .gName{background:rgba(255,90,31,.22)}
 .android .search input{font-size:16px}
-html.webos #nav [data-view=dl],html.webos #nav [data-view=multi],html.webos [data-a=dl],html.webos .dlb,html.webos [data-a=dlseason],html.webos [data-a=pip],html.webos [data-m=pip]{display:none!important}
+html.webos #nav [data-view=dl],html.webos [data-a=dl],html.webos .dlb,html.webos [data-a=dlseason],html.webos [data-a=pip],html.webos [data-m=pip]{display:none!important}
 #liveWrap.pfs{position:fixed!important;top:0;left:0;right:0;bottom:0;width:100%!important;height:100%!important;max-height:none!important;padding:0!important;border-radius:0!important;z-index:85;background:#000}
 #liveWrap.pfs video{position:absolute;top:0;left:0;width:100%;height:100%}
 #pfsInfo{position:fixed;left:40px;top:30px;z-index:86;background:#0c0e13dd;border-left:4px solid var(--ac);border-radius:8px;padding:12px 18px;max-width:60%;display:none}
@@ -1159,6 +1182,7 @@ html.webos #nav [data-view=dl],html.webos #nav [data-view=multi],html.webos [dat
   </nav>
   <div class="search"><input id="q" placeholder="Buscar canal, filme ou série…" autocomplete="off"></div>
   <div id="status" class="status"></div>
+  <button id="btnProf" class="icon" title="Trocar de perfil"></button>
   <button id="btnSettings" class="icon" title="Configurações">⚙</button>
 </header>
 <main>
@@ -1180,7 +1204,7 @@ html.webos #nav [data-view=dl],html.webos #nav [data-view=multi],html.webos [dat
   <section id="v-movie" class="view"><aside class="cats" id="movieCats"></aside><div class="grid" id="movieGrid"></div></section>
   <section id="v-series" class="view"><aside class="cats" id="seriesCats"></aside><div class="grid" id="seriesGrid"></div></section>
   <section id="v-multi" class="view"><div class="mvWrap" id="mvWrap">
-    <div class="guideBar"><b>Multitela</b><span class="muted small">Clique num quadro para ouvir o som dele · duplo clique = tela cheia · teclas 1 a 4 trocam o som</span><span style="flex:1"></span><button class="btn sm" data-l="4">▦ 2×2</button><button class="btn sm" data-l="13">◧ 1 + 3</button><button class="btn sm" id="mvFs">⛶ Tela cheia</button><button class="btn sm danger" id="mvClear">Limpar</button></div>
+    <div class="guideBar"><b>Multitela</b><span class="muted small">Clique num quadro para ouvir o som dele · duplo clique = tela cheia · teclas 1 a 4 trocam o som</span><span style="flex:1"></span><button class="btn sm" data-l="2">▥ 2 telas</button><button class="btn sm" data-l="3">◧ 3 telas</button><button class="btn sm" data-l="4">▦ 4 telas</button><button class="btn sm" data-l="13">◧ 1 + 3</button><button class="btn sm" id="mvFs">⛶ Tela cheia</button><button class="btn sm danger" id="mvClear">Limpar</button></div>
     <div class="mvGrid" id="mvGrid"></div>
   </div></section>
   <section id="v-fav" class="view"><div class="favBox" id="favBox"></div></section>
@@ -1195,6 +1219,7 @@ html.webos #nav [data-view=dl],html.webos #nav [data-view=multi],html.webos [dat
   <div class="vmsg" id="vodMsg"></div>
 </div>
 <div id="mini" class="mini"><div class="miniBar" id="miniBar"><span id="miniName"></span><button data-m="live" title="Voltar ao vivo">⟳</button><button data-m="pip" title="Janela flutuante fora do navegador (Picture-in-Picture)">⧉</button><button data-m="back" title="Voltar para o canal">⤢</button><button data-m="close" title="Parar e fechar">✕</button></div><div id="miniSlot"></div></div>
+<div id="profiles" class="hidden"></div>
 <div id="osk" class="hidden"></div>
 <div id="pfsInfo"></div>
 <div class="toast" id="toast"></div>
@@ -1325,9 +1350,10 @@ const S = {
   sources: LS.get("sources", []),
   active: LS.get("active", null),
   favs: LS.get("favs", {}),
-  prog: LS.get("prog", {}),
+  prog: {},
+  prof: null,
   hist: LS.get("hist", {}),
-  cfg: Object.assign({ ua: "", fmt: "auto", hideAdult: false, favF: "Fran", favB: "Berga", pcAddr: "" }, LS.get("cfg", {})),
+  cfg: Object.assign({ ua: "", fmt: "auto", hideAdult: false, favF: "Fran", favB: "Berga", pcAddr: "", askProf: true }, LS.get("cfg", {})),
   favTab: LS.get("favTab", "b"),
   items: { live: [], movie: [], series: [] },
   cat: { live: [], movie: [], series: [] },
@@ -1978,7 +2004,10 @@ function shortEpg(it) {
 }
 function histList() {
   const id = S.src && S.src.id;
-  return id ? S.hist[id] || (S.hist[id] = []) : [];
+  if (!id) return [];
+  const k = id + "|" + (S.prof || "");
+  if (!S.hist[k]) S.hist[k] = (S.hist[id] || []).slice();
+  return S.hist[k];
 }
 function histAdd(it) {
   if (!it || !S.src) return;
@@ -2000,8 +2029,16 @@ function prevChannel() {
   if (h[0]) playLive(h[0]);
   else toast("Nenhum canal anterior ainda.");
 }
-const FW = ["f", "b"];
-const favName = (w) => (w === "f" ? S.cfg.favF : S.cfg.favB) || (w === "f" ? "Fran" : "Berga");
+const FW = ["b"];
+const profById = (id) => (S.profiles || []).find((p) => p.id === id);
+const favName = (w) => {
+  const p = profById(w);
+  return p ? p.name : w === "f" ? S.cfg.favF || "Fran" : w === "b" ? S.cfg.favB || "Berga" : "Perfil";
+};
+const favColor = (w) => {
+  const p = profById(w);
+  return p ? p.color : "#ffc53d";
+};
 const favL = (w) => favName(w).trim().charAt(0).toUpperCase() || w.toUpperCase();
 function favRoot() {
   const id = S.src && S.src.id;
@@ -2018,14 +2055,15 @@ function favRoot() {
 function favBucket(t, w) {
   const x = favRoot();
   if (!x) return {};
-  const u = x[w || "b"] || (x[w || "b"] = {});
+  w = w || FW[0];
+  const u = x[w] || (x[w] = {});
   return u[t] || (u[t] = {});
 }
 const isFav = (t, it, w) => !!favBucket(t, w)[it.k];
-const starBtns = (t, it) => `<span class="stars">${FW.map((w) => `<button class="star${isFav(t, it, w) ? " on" : ""}" data-w="${w}" title="Favoritos ${esc(favName(w))}">★<i>${esc(favL(w))}</i></button>`).join("")}</span>`;
+const starBtns = (t, it) => `<span class="stars">${FW.map((w) => `<button class="star${isFav(t, it, w) ? " on" : ""}" data-w="${w}" style="--pc:${favColor(w)}" title="Favoritos ${esc(favName(w))}">★<i>${esc(favL(w))}</i></button>`).join("")}</span>`;
 const favBtnTxt = (t, it, w) => `${isFav(t, it, w) ? "★" : "☆"} ${favName(w)}`;
 function toggleFav(t, it, w) {
-  w = w || "b";
+  w = w || FW[0];
   const b = favBucket(t, w);
   if (b[it.k]) delete b[it.k];
   else b[it.k] = snap(it);
@@ -2042,7 +2080,7 @@ function toggleFav(t, it, w) {
   if (S.view === "fav") renderFav();
   if (S.cur && S.cur.k === it.k) renderLiveInfo();
   if (S.view === "guide" && S.guideCat === "fav:" + w) renderGuide();
-  toast((on ? "Adicionado aos favoritos " : "Removido dos favoritos ") + "d" + (w === "f" ? "a " : "o ") + favName(w));
+  toast((on ? "Adicionado aos favoritos de " : "Removido dos favoritos de ") + favName(w));
   return on;
 }
 function saveProg(force) {
@@ -2054,15 +2092,16 @@ function saveProg(force) {
   else S.prog[V.it.k] = { t, d, at: Date.now(), it: snap(V.it) };
   const ks = Object.keys(S.prog).sort((a, b) => S.prog[b].at - S.prog[a].at);
   ks.slice(80).forEach((k) => delete S.prog[k]);
-  LS.set("prog", S.prog);
+  saveProgLS();
 }
+const hideAdultOn = () => !!(S.cfg.hideAdult || (profById(S.prof) || {}).kids);
 function visibleCats(t) {
   const c = S.cat[t] || [];
-  return S.cfg.hideAdult ? c.filter((x) => !ADULT.test(x.name)) : c;
+  return hideAdultOn() ? c.filter((x) => !ADULT.test(x.name)) : c;
 }
 function itemsOf(t) {
   let a = S.items[t];
-  if (S.cfg.hideAdult) {
+  if (hideAdultOn()) {
     const bad = new Set((S.cat[t] || []).filter((x) => ADULT.test(x.name)).map((x) => x.id));
     if (bad.size) a = a.filter((i) => !bad.has(i.group));
   }
@@ -2137,12 +2176,12 @@ function renderLiveInfo() {
     return;
   }
   const a = epgOf(it) || [], t = nowS(), cur = a.find((p) => p[0] <= t && t < p[1]), nx = a.filter((p) => p[0] >= (cur ? cur[1] : t) - 1).slice(0, 14);
-  box.innerHTML = `<div class="niTop"><img ${it.logo ? `src="${esc(it.logo)}"` : ""} alt=""><div class="grow"><div class="niName">${esc(it.name)}</div>${cur ? `<div class="niProg">${esc(cur[2])}</div><div class="niTime">${hhmm(cur[0])} – ${hhmm(cur[1])} · termina em ${Math.max(1, Math.round((cur[1] - t) / 60))} min</div><div class="bar big"><i style="width:${pct(cur)}%"></i></div>` : `<div class="niTime">${S.epg || it._short ? "Sem programação para este canal" : "Guia de programação não carregado"}</div>`}</div><span class="stars" style="font-size:24px">${FW.map((w) => `<button class="star${isFav("live", it, w) ? " on" : ""}" data-a="fav" data-w="${w}" title="Favoritos ${esc(favName(w))}" style="font-size:26px">★<i>${esc(favL(w))}</i></button>`).join("")}</span>${histItems().some((x) => x !== it) ? '<button class="btn sm" data-a="prev" title="Voltar ao canal anterior">↩ Anterior</button>' : ""}<button class="btn sm" data-a="golive" title="Pular para o momento atual da transmissão (resolve travadas)">⟳ Ao vivo</button>${S.x && it.arch ? '<button class="btn sm" data-a="arch" title="Assistir programas que já passaram">⏪ Anteriores</button>' : ""}<button class="btn sm" data-a="pip" title="Assistir numa janela flutuante por cima de qualquer programa">⧉ Flutuante</button><button class="btn sm" data-a="fs">⛶ Tela cheia</button></div>${cur && cur[3] ? `<p class="desc">${esc(cur[3])}</p>` : ""}`;
+  box.innerHTML = `<div class="niTop"><img ${it.logo ? `src="${esc(it.logo)}"` : ""} alt=""><div class="grow"><div class="niName">${esc(it.name)}</div>${cur ? `<div class="niProg">${esc(cur[2])}</div><div class="niTime">${hhmm(cur[0])} – ${hhmm(cur[1])} · termina em ${Math.max(1, Math.round((cur[1] - t) / 60))} min</div><div class="bar big"><i style="width:${pct(cur)}%"></i></div>` : `<div class="niTime">${S.epg || it._short ? "Sem programação para este canal" : "Guia de programação não carregado"}</div>`}</div><span class="stars" style="font-size:24px">${FW.map((w) => `<button class="star${isFav("live", it, w) ? " on" : ""}" data-a="fav" data-w="${w}" style="--pc:${favColor(w)};font-size:26px" title="Favoritos ${esc(favName(w))}" style="font-size:26px">★<i>${esc(favL(w))}</i></button>`).join("")}</span>${histItems().some((x) => x !== it) ? '<button class="btn sm" data-a="prev" title="Voltar ao canal anterior">↩ Anterior</button>' : ""}<button class="btn sm" data-a="golive" title="Pular para o momento atual da transmissão (resolve travadas)">⟳ Ao vivo</button>${S.x && it.arch ? '<button class="btn sm" data-a="arch" title="Assistir programas que já passaram">⏪ Anteriores</button>' : ""}<button class="btn sm" data-a="pip" title="Assistir numa janela flutuante por cima de qualquer programa">⧉ Flutuante</button><button class="btn sm" data-a="fs">⛶ Tela cheia</button></div>${cur && cur[3] ? `<p class="desc">${esc(cur[3])}</p>` : ""}`;
   ep.innerHTML = nx.length ? "<h4>A seguir</h4>" + nx.map((p) => `<div class="ep${recMark(it, p) ? " rec" : ""}" tabindex="0" data-s="${p[0]}"><span class="t">${hhmm(p[0])}</span><span>${esc(p[2])}</span></div>`).join("") : "";
 }
 function renderGuide() {
   const sel = $("#guideCat"), cats = visibleCats("live");
-  if (!S.guideCat) S.guideCat = S.sel.live !== "*" && S.sel.live.slice(0, 4) !== "fav:" ? S.sel.live : Object.keys(favBucket("live", "b")).length ? "fav:b" : Object.keys(favBucket("live", "f")).length ? "fav:f" : cats[0] && cats[0].id || "fav:b";
+  if (!S.guideCat) S.guideCat = S.sel.live !== "*" && S.sel.live.slice(0, 4) !== "fav:" ? S.sel.live : Object.keys(favBucket("live", FW[0])).length ? "fav:" + FW[0] : cats[0] && cats[0].id || "fav:" + FW[0];
   sel.innerHTML = '<option value="hist">🕘 Últimos vistos</option>' + FW.map((w) => `<option value="fav:${w}">★ ${esc(favName(w))}</option>`).join("") + cats.map((c) => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join("");
   sel.value = S.guideCat;
   let chs = S.guideCat === "hist" ? histItems() : S.guideCat.slice(0, 4) === "fav:" ? S.items.live.filter((i) => isFav("live", i, S.guideCat.slice(4))) : S.items.live.filter((i) => i.group === S.guideCat);
@@ -2185,8 +2224,9 @@ function renderFav() {
     items.forEach((i) => g.appendChild(make(i)));
     box.appendChild(g);
   };
-  const w = S.favTab === "f" ? "f" : "b", tabs = document.createElement("div");
+  const w = FW.includes(S.favTab) ? S.favTab : FW[0], tabs = document.createElement("div");
   tabs.className = "favTabs";
+  if (FW.length < 2) tabs.style.display = "none";
   tabs.innerHTML = FW.map((x) => `<button class="btn${x === w ? " pri" : ""}" data-ft="${x}">★ Favoritos ${esc(favName(x))}</button>`).join("");
   box.appendChild(tabs);
   sec("Continuar assistindo", cont, (it) => {
@@ -2201,7 +2241,7 @@ function renderFav() {
     const p = document.createElement("p");
     p.className = "muted";
     p.style.marginTop = "16px";
-    p.innerHTML = `Nada nos favoritos d${w === "f" ? "a" : "o"} ${esc(favName(w))} ainda. Toque na estrela com <b>${esc(favL(w))}</b> de um canal, filme ou série.`;
+    p.innerHTML = `Nada nos favoritos de ${esc(favName(w))} ainda. Toque na estrela <b>★</b> de um canal, filme ou série.`;
     box.appendChild(p);
   }
 }
@@ -2218,6 +2258,10 @@ function renderAll() {
 }
 function setView(v) {
   if (v !== "live" && pfsOn()) pfsExit();
+  if (v !== "multi") {
+    $("#mvWrap").classList.remove("pfs");
+    document.querySelectorAll(".mvCell.cfs").forEach((c) => c.classList.remove("cfs"));
+  }
   const prev = S.view;
   S.view = v;
   LS.set("view", v);
@@ -2345,18 +2389,21 @@ function mvItem(i) {
   const k = mvSlots()[i];
   return k ? S.items.live.find((x) => x.k === k) || null : null;
 }
+const mvN = () => ({ "2": 2, "3": 3, "4": 4, "13": 4 })[MV.layout] || 4;
 function mvBuild() {
   const g = $("#mvGrid");
-  g.className = "mvGrid" + (MV.layout === "13" ? " l13" : "");
+  g.className = "mvGrid" + (MV.layout === "4" ? "" : " l" + MV.layout);
   document.querySelectorAll("#v-multi [data-l]").forEach((b) => b.classList.toggle("pri", b.dataset.l === MV.layout));
-  if (MV.built) return;
-  MV.built = true;
-  g.innerHTML = [0, 1, 2, 3].map((i) => `<div class="mvCell" tabindex="0" data-i="${i}"><video id="mv${i}" playsinline muted></video><div class="vmsg" id="mv${i}Msg"></div><div class="mvAdd"><div><b>+</b>Escolher canal</div></div><div class="mvLbl"><span></span><button data-x="swap" title="Trocar canal">⇄ Trocar</button><button data-x="fs" title="Tela cheia">⛶</button><button data-x="rm" title="Remover">✕</button></div><div class="mvAud">🔊 som</div></div>`).join("");
-  for (let i = 0; i < 4; i++) wireVideo($("#mv" + i), "mv" + i);
+  if (!MV.built) {
+    MV.built = true;
+    g.innerHTML = [0, 1, 2, 3].map((i) => `<div class="mvCell" tabindex="0" data-i="${i}"><video id="mv${i}" playsinline muted></video><div class="vmsg" id="mv${i}Msg"></div><div class="mvAdd"><div><b>+</b>Escolher canal</div></div><div class="mvLbl"><span></span><button data-x="swap" title="Trocar canal">⇄ Trocar</button><button data-x="fs" title="Tela cheia">⛶</button><button data-x="rm" title="Remover">✕</button></div><div class="mvAud">🔊 som</div></div>`).join("");
+    for (let i = 0; i < 4; i++) wireVideo($("#mv" + i), "mv" + i);
+  }
+  document.querySelectorAll(".mvCell").forEach((c, i) => c.classList.toggle("off", i >= mvN()));
 }
 function mvRender() {
   mvBuild();
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < mvN(); i++) {
     const c = $(`.mvCell[data-i="${i}"]`), it = mvItem(i);
     c.querySelector(".mvAdd").style.display = it ? "none" : "grid";
     c.querySelector(".mvLbl").style.display = it ? "flex" : "none";
@@ -2380,14 +2427,14 @@ function mvPlay(i, it) {
 function mvStart() {
   if (S.nativeOpen || S.appPaused) return;
   mvRender();
-  if (!mvItem(MV.aud)) {
-    const f = [0, 1, 2, 3].find((i) => mvItem(i));
+  if (MV.aud >= mvN() || !mvItem(MV.aud)) {
+    const f = [0, 1, 2, 3].slice(0, mvN()).find((i) => mvItem(i));
     MV.aud = f === void 0 ? 0 : f;
   }
   mvAudio();
   let d = 0;
   for (let i = 0; i < 4; i++) {
-    const it = mvItem(i), v = $("#mv" + i);
+    const it = i < mvN() ? mvItem(i) : null, v = $("#mv" + i);
     if (it && v._k !== it.k) {
       v._k = it.k;
       const w = d;
@@ -2400,7 +2447,11 @@ function mvStart() {
       vmsg("mv" + i, "");
     }
   }
-  const n = mvSlots().filter(Boolean).length, mx = S.acct ? +S.acct.max : 0;
+  const n = mvSlots().slice(0, mvN()).filter(Boolean).length, mx = S.acct ? +S.acct.max : 0;
+  if (TV && n > 1 && !LS.get("mvTvTip", 0)) {
+    LS.set("mvTvTip", 1);
+    setTimeout(() => toast("Dica: algumas TVs só aguentam 2 vídeos ao mesmo tempo. Se algum quadro ficar preto, use 2 telas."), 2500);
+  }
   if (mx && n > mx) toast(`Seu plano permite ${mx} ${mx === 1 ? "conexão" : "conexões"} ao mesmo tempo. Com ${n} canais abertos, alguns podem não carregar.`, true);
 }
 function mvStop() {
@@ -2829,7 +2880,7 @@ function openSettings(edit) {
     <div class="row2"><label>Formato dos canais ao vivo (Xtream)<select name="fmt"><option value="auto">Automático</option><option value="m3u8">HLS (.m3u8)</option><option value="ts">MPEG-TS (.ts)</option></select></label>
     <label>User-Agent enviado ao provedor<input name="ua" value="${esc(S.cfg.ua)}" placeholder="Padrão: VLC"></label></div>
     ${AND || WEBOS ? "" : `<div class="row2"><label>Pasta dos downloads<input name="dldir" value="${esc(DLS.dir)}"></label><label>Downloads ao mesmo tempo<select name="dlmax">${[1, 2, 3, 4].map((n) => `<option value="${n}" ${+DLS.max === n ? "selected" : ""}>${n}</option>`).join("")}</select></label></div>`}
-    <div class="row2"><label>Nome dos favoritos 1 (estrela rosa)<input name="favF" value="${esc(S.cfg.favF)}"></label><label>Nome dos favoritos 2 (estrela amarela)<input name="favB" value="${esc(S.cfg.favB)}"></label></div>
+    <label class="chk"><input type="checkbox" name="askProf" ${S.cfg.askProf !== false ? "checked" : ""}> Perguntar “Quem está assistindo?” ao abrir o app</label>
     ${AND || WEBOS ? `<label>Computador que grava os programas (endereço do Berga TV no PC, ex.: 192.168.1.24:8765)<input name="pcAddr" value="${esc(S.cfg.pcAddr)}" placeholder="Abra o atalho Berga TV (rede Wi-Fi) no PC e copie o endereço"></label>` : ""}
     <label class="chk"><input type="checkbox" name="hideAdult" ${S.cfg.hideAdult ? "checked" : ""}> Ocultar categorias adultas</label>
     <div class="mBtns"><button class="btn" type="submit">Salvar preferências</button><button class="btn" type="button" data-epg>Recarregar guia (EPG)</button></div>
@@ -2920,7 +2971,7 @@ function openSettings(edit) {
     const f = ev.target;
     if (f.id === "cfgForm") {
       const old2 = S.cfg.fmt;
-      S.cfg = { ua: f.ua.value.trim(), fmt: f.fmt.value, hideAdult: f.hideAdult.checked, favF: f.favF.value.trim() || "Fran", favB: f.favB.value.trim() || "Berga", pcAddr: f.pcAddr ? normPc(f.pcAddr.value) : S.cfg.pcAddr };
+      S.cfg = { ua: f.ua.value.trim(), fmt: f.fmt.value, hideAdult: f.hideAdult.checked, favF: S.cfg.favF, favB: S.cfg.favB, askProf: f.askProf.checked, pcAddr: f.pcAddr ? normPc(f.pcAddr.value) : S.cfg.pcAddr };
       REC.sig = "";
       LS.set("cfg", S.cfg);
       const dd = f.dldir ? f.dldir.value.trim() : "", dm = f.dlmax ? +f.dlmax.value : +DLS.max;
@@ -3038,7 +3089,7 @@ $("#favBox").onclick = (e) => {
     const pr = S.prog[it.k];
     if (e.target.closest(".star")) {
       delete S.prog[it.k];
-      LS.set("prog", S.prog);
+      saveProgLS();
       renderFav();
       return;
     }
@@ -3097,7 +3148,7 @@ $("#mvGrid").addEventListener("click", (e) => {
   if (x) {
     const a = x.dataset.x;
     if (a === "swap") return mvPick(i);
-    if (a === "fs") return fs(c);
+    if (a === "fs") return TV ? c.classList.toggle("cfs") : fs(c);
     if (a === "rm") {
       mvSlots()[i] = null;
       LS.set("mv", S.mvAll);
@@ -3119,14 +3170,21 @@ $("#mvGrid").addEventListener("click", (e) => {
 });
 $("#mvGrid").addEventListener("dblclick", (e) => {
   const c = e.target.closest(".mvCell");
-  if (c && mvItem(+c.dataset.i) && !e.target.closest("button")) fs(c);
+  if (c && mvItem(+c.dataset.i) && !e.target.closest("button")) TV ? c.classList.toggle("cfs") : fs(c);
 });
 document.querySelectorAll("#v-multi [data-l]").forEach((b) => b.onclick = () => {
   MV.layout = b.dataset.l;
   LS.set("mvLayout", MV.layout);
-  mvBuild();
+  mvStart();
 });
-$("#mvFs").onclick = () => fs($("#mvWrap"));
+$("#mvFs").onclick = () => {
+  if (TV) {
+    $("#mvWrap").classList.toggle("pfs");
+    if ($("#mvWrap").classList.contains("pfs")) toast("Voltar sai da tela cheia");
+    return;
+  }
+  fs($("#mvWrap"));
+};
 $("#mvClear").onclick = () => {
   S.mvAll[S.src ? S.src.id : "~"] = [null, null, null, null];
   LS.set("mv", S.mvAll);
@@ -3311,7 +3369,7 @@ document.addEventListener("keydown", (e) => {
   }
   if (modalOpen) return;
   if (S.view === "multi") {
-    if (/^[1-4]$/.test(e.key) && mvItem(+e.key - 1)) {
+    if (/^[1-4]$/.test(e.key) && +e.key <= mvN() && mvItem(+e.key - 1)) {
       MV.aud = +e.key - 1;
       mvAudio();
     } else if (e.key === "f" || e.key === "F") fs($("#mvWrap"));
@@ -3407,7 +3465,7 @@ window.onNativeClosed = function(j) {
     if (d - t < Math.max(60, d * 0.04)) delete S.prog[w.k];
     else if (t >= 20) S.prog[w.k] = { t, d, at: Date.now(), it };
   });
-  LS.set("prog", S.prog);
+  saveProgLS();
   if (j && j.mode === "live" && j.k) {
     (j.visited || []).forEach((k) => {
       const v = S.items.live.find((x) => x.k === k);
@@ -3434,6 +3492,26 @@ window.bergaBack = function() {
   if (pfsOn()) {
     pfsExit();
     return true;
+  }
+  const cf = document.querySelector(".mvCell.cfs");
+  if (cf) {
+    cf.classList.remove("cfs");
+    return true;
+  }
+  if ($("#mvWrap").classList.contains("pfs")) {
+    $("#mvWrap").classList.remove("pfs");
+    return true;
+  }
+  if (profOpen()) {
+    if (S.prof) {
+      if (PF.edit) {
+        PF.edit = null;
+        renderProfiles();
+        return true;
+      }
+      closeProfiles();
+      return true;
+    }
   }
   if (document.fullscreenElement) {
     document.exitFullscreen().catch(() => {
@@ -3497,11 +3575,11 @@ window.bergaAppResume = function() {
 };
 function spatial(dir) {
   const cur = document.activeElement && document.activeElement !== document.body ? document.activeElement : null;
-  const root = oskOpen() ? $("#osk") : !$("#modal").classList.contains("hidden") ? $("#modal") : document;
+  const root = oskOpen() ? $("#osk") : profOpen() ? $("#profiles") : !$("#modal").classList.contains("hidden") ? $("#modal") : document;
   const els = [...root.querySelectorAll('button,input,select,[tabindex]:not([tabindex="-1"])')].filter((e) => {
     if (e.disabled || e.offsetParent === null) return false;
     const r = e.getBoundingClientRect();
-    return r.width > 0 && r.height > 0 && !e.closest(".hidden") && !(root === document && (e.closest("#modal") || e.closest("#osk")));
+    return r.width > 0 && r.height > 0 && !e.closest(".hidden") && !(root === document && (e.closest("#modal") || e.closest("#osk") || e.closest("#profiles")));
   });
   if (!cur || !els.includes(cur)) {
     const f = els.find((e) => e.matches(".ch.on")) || els.find((e) => e.matches("#nav .on")) || els[0];
@@ -3806,6 +3884,166 @@ $("#recBox").onclick = (e) => __async(this, null, function* () {
     toast("Erro: " + err.message, true);
   }
 });
+const PCOLORS = ["#ff6fae", "#ffc53d", "#4dabf7", "#51cf66", "#ff8148", "#b197fc", "#20c997", "#e9ecef"];
+const PF = { edit: null, manage: false };
+const profOpen = () => !$("#profiles").classList.contains("hidden");
+const profLetter = (p) => (p.name || "?").trim().charAt(0).toUpperCase() || "?";
+function profSave() {
+  LS.set("profiles", S.profiles);
+}
+function profInit() {
+  S.profiles = LS.get("profiles", null);
+  if (!S.profiles || !S.profiles.length) {
+    S.profiles = [{ id: "b", name: S.cfg.favB || "Berga", color: "#ffc53d" }, { id: "f", name: S.cfg.favF || "Fran", color: "#ff6fae" }];
+    profSave();
+  }
+  const last = LS.get("profLast", null);
+  if (S.profiles.length > 1 && S.cfg.askProf !== false) openProfiles(true);
+  else profSelect(profById(last) ? last : S.profiles[0].id, true);
+}
+function profSelect(id, quiet) {
+  const p = profById(id);
+  if (!p) return;
+  S.prof = id;
+  LS.set("profLast", id);
+  FW.length = 0;
+  FW.push(id);
+  S.favTab = id;
+  const pr = LS.get("prog:" + id, null);
+  S.prog = pr || JSON.parse(JSON.stringify(LS.get("prog", {})));
+  if (!pr) saveProgLS();
+  const b = $("#btnProf");
+  b.textContent = profLetter(p);
+  b.style.background = p.color;
+  b.title = "Perfil: " + p.name + " (trocar)";
+  closeProfiles();
+  if (S.src) renderAll();
+  if (!quiet) toast("Olá, " + p.name + "!");
+  if (TV) setTimeout(() => {
+    const n = $("#nav button.on");
+    n && n.focus();
+  }, 80);
+}
+function saveProgLS() {
+  if (S.prof) LS.set("prog:" + S.prof, S.prog);
+}
+function openProfiles(start) {
+  PF.edit = null;
+  PF.manage = false;
+  PF.start = !!start;
+  $("#profiles").classList.remove("hidden");
+  renderProfiles();
+}
+function closeProfiles() {
+  $("#profiles").classList.add("hidden");
+  PF.edit = null;
+}
+function renderProfiles() {
+  const box = $("#profiles");
+  if (PF.edit) {
+    const p = PF.edit, isNew = !profById(p.id);
+    box.innerHTML = `<div class="pEdit"><h2 style="margin-top:0">${isNew ? "Novo perfil" : "Editar perfil"}</h2>
+      <label>Nome<input type="text" id="pfName" value="${esc(p.name)}" maxlength="20" autocomplete="off"></label>
+      <label>Cor</label><div class="pCols">${PCOLORS.map((c) => `<button type="button" data-col="${c}" class="${c === p.color ? "on" : ""}" style="background:${c}"></button>`).join("")}</div>
+      <label class="chk"><input type="checkbox" id="pfKid" ${p.kids ? "checked" : ""}> Perfil infantil (esconde canais e categorias adultas)</label>
+      <div class="mBtns"><button class="btn pri" data-pf="save">Salvar</button><button class="btn" data-pf="cancel">Cancelar</button>${!isNew && S.profiles.length > 1 ? '<button class="btn danger" data-pf="del">Excluir perfil</button>' : ""}</div></div>`;
+    if (TV) setTimeout(() => {
+      const i = $("#pfName");
+      i && i.focus();
+    }, 60);
+    return;
+  }
+  box.innerHTML = `<h1>${PF.manage ? "Gerenciar perfis" : "Quem está assistindo?"}</h1><div class="pGrid">${S.profiles.map((p) => `<button class="pTile" data-p="${esc(p.id)}"><div class="pAv" style="background:${p.color}">${esc(profLetter(p))}${p.kids ? '<span class="kid">INFANTIL</span>' : ""}${PF.manage ? '<span class="ed">✎</span>' : ""}</div>${esc(p.name)}</button>`).join("")}${S.profiles.length < 6 ? '<button class="pTile" data-p="+"><div class="pAv add">+</div>Adicionar perfil</button>' : ""}</div>
+    <div class="pBtns">${PF.manage ? '<button class="btn pri" data-pf="done">Concluído</button>' : '<button class="btn" data-pf="manage">✎ Gerenciar perfis</button>'}${!PF.start && S.prof && !PF.manage ? '<button class="btn" data-pf="close">Voltar</button>' : ""}</div>`;
+  if (TV) setTimeout(() => {
+    const t = document.querySelector(`.pTile[data-p="${S.prof || LS.get("profLast", "")}"]`) || document.querySelector(".pTile");
+    t && t.focus();
+  }, 60);
+}
+$("#profiles").addEventListener("click", (e) => {
+  const t = e.target.closest("[data-p]"), b = e.target.closest("[data-pf]"), c = e.target.closest("[data-col]");
+  if (c && PF.edit) {
+    PF.edit.name = $("#pfName").value;
+    PF.edit.kids = $("#pfKid").checked;
+    PF.edit.color = c.dataset.col;
+    const fc = c.dataset.col;
+    renderProfiles();
+    const nb = document.querySelector(`[data-col="${fc}"]`);
+    nb && nb.focus();
+    return;
+  }
+  if (t) {
+    const id = t.dataset.p;
+    if (id === "+") {
+      const used = S.profiles.map((p) => p.color);
+      PF.edit = { id: "p" + Date.now().toString(36), name: "", color: PCOLORS.find((x) => !used.includes(x)) || PCOLORS[0], kids: false };
+      renderProfiles();
+      return;
+    }
+    if (PF.manage) {
+      PF.edit = Object.assign({}, profById(id));
+      renderProfiles();
+      return;
+    }
+    profSelect(id);
+    return;
+  }
+  if (!b) return;
+  const a = b.dataset.pf;
+  if (a === "manage") {
+    PF.manage = true;
+    renderProfiles();
+    return;
+  }
+  if (a === "done") {
+    PF.manage = false;
+    renderProfiles();
+    return;
+  }
+  if (a === "close") {
+    closeProfiles();
+    return;
+  }
+  if (a === "cancel") {
+    PF.edit = null;
+    renderProfiles();
+    return;
+  }
+  if (a === "save") {
+    const n = $("#pfName").value.trim();
+    if (!n) {
+      toast("Digite um nome para o perfil.", true);
+      return;
+    }
+    PF.edit.name = n;
+    PF.edit.kids = $("#pfKid").checked;
+    const i = S.profiles.findIndex((p) => p.id === PF.edit.id);
+    if (i >= 0) S.profiles[i] = PF.edit;
+    else S.profiles.push(PF.edit);
+    profSave();
+    if (PF.edit.id === S.prof) profSelect(S.prof, true), openProfiles(false), PF.manage = true;
+    PF.edit = null;
+    renderProfiles();
+    return;
+  }
+  if (a === "del") {
+    const p = PF.edit;
+    if (!confirm('Excluir o perfil "' + p.name + '"? Os favoritos e o histórico dele serão apagados.')) return;
+    S.profiles = S.profiles.filter((x) => x.id !== p.id);
+    profSave();
+    LS.set("prog:" + p.id, null);
+    for (const k in S.favs) if (S.favs[k] && S.favs[k][p.id]) delete S.favs[k][p.id];
+    LS.set("favs", S.favs);
+    if (S.prof === p.id) {
+      S.prof = null;
+      LS.set("profLast", null);
+    }
+    PF.edit = null;
+    renderProfiles();
+    return;
+  }
+});
+$("#btnProf").onclick = () => openProfiles(false);
 function scrollParents(el) {
   const a = [];
   let p = el.parentElement;
@@ -4059,13 +4297,15 @@ function webosUpdCheck() {
   });
 }
 (function init() {
-  setView(["live", "guide", "movie", "series", "multi", "fav", "dl", "rec"].includes(S.view) && !(WEBOS && ["multi", "dl"].includes(S.view)) ? S.view : "live");
+  profInit();
+  setView(["live", "guide", "movie", "series", "multi", "fav", "dl", "rec"].includes(S.view) && !(WEBOS && S.view === "dl") ? S.view : "live");
   dlFetch();
   recFetch();
   if (!window.Hls || !window.mpegts) toast("Não consegui carregar os componentes de vídeo (precisa de internet). Alguns canais podem não abrir.", true);
   window.__bergaOk = true;
   loadActive(false);
   if (TV) setTimeout(() => {
+    if (profOpen()) return;
     const b = $("#nav button.on");
     b && b.focus();
   }, 400);
