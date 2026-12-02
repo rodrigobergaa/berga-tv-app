@@ -3337,8 +3337,20 @@ document.addEventListener("keydown", (e) => {
       }
     }
   }
-  if (TV && /^Arrow/.test(e.key) && !(e.target.tagName === "SELECT")) {
-    if (typing && (e.key === "ArrowLeft" || e.key === "ArrowRight")) return;
+  if (TV && e.target.tagName === "SELECT" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+    const sl = e.target, n = sl.options.length;
+    if (n) {
+      e.preventDefault();
+      sl.selectedIndex = (sl.selectedIndex + (e.key === "ArrowRight" ? 1 : -1) + n) % n;
+      sl.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+    return;
+  }
+  if (TV && /^Arrow/.test(e.key)) {
+    if (typing && (e.key === "ArrowLeft" || e.key === "ArrowRight") && !(typeof OSKON !== "undefined" && OSKON && !oskOpen())) {
+      const t = e.target, L = (t.value || "").length, p = t.selectionStart;
+      if (!(t.type === "text" || t.type === "search") || p == null || (e.key === "ArrowLeft" ? p > 0 : p < L)) return;
+    }
     e.preventDefault();
     spatial(e.key);
     return;
